@@ -1,6 +1,6 @@
-  * [OPDS Spec support](https://specs.opds.io/opds-1.2)
+  * [OPDS Spec 1.2](https://specs.opds.io/opds-1.2)
 
-## oPDS Addresses
+## OPDS Addresses
 
   * [Project Gutenberg](https://m.gutenberg.org/ebooks.opds/?format=opds)
 
