@@ -1,5 +1,6 @@
   * [OPDS Spec 1.2](https://specs.opds.io/opds-1.2)
   * https://github.com/opds-community/awesome-opds
+  * tested clients https://github.com/clach04/dir2opds/wiki
 
 ## OPDS Addresses
 
