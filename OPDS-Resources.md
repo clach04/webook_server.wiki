@@ -7,6 +7,7 @@
   * [Project Gutenberg](https://m.gutenberg.org/ebooks.opds/?format=opds)
 
 TODO sample extracts and URLs https://github.com/clach04/webook_server/issues/4
-  * Example book, [The stone dragon and other tragic romances - Gilchrist, Murray -- Project Gutenberg](https://www.gutenberg.org/ebooks/76153). 
+  * Example book, [The stone dragon and other tragic romances - Gilchrist, Murray -- Project Gutenberg](https://www.gutenberg.org/ebooks/76153).
+  * https://standardebooks.org/ebooks/anonymous/gudrun/mary-pickering-nichols
 
 
