@@ -16,6 +16,7 @@
 
 ```
 curl -v https://m.gutenberg.org/ebooks.opds/?format=opds -o gutenberg_opds_root.atom
+curl -v https://m.gutenberg.org/ebooks/search.opds/?sort_order=release_date -o gutenberg_opds_latest.atom
 ```
 ------
 
