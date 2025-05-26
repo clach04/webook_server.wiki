@@ -6,6 +6,6 @@
 
   * [Project Gutenberg](https://m.gutenberg.org/ebooks.opds/?format=opds)
 
-TODO sample extracts and URLs
+TODO sample extracts and URLs https://github.com/clach04/webook_server/issues/4
 
 
