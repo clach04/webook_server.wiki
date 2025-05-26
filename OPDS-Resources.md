@@ -8,6 +8,8 @@
   * [standard ebooks OPDS server](https://standardebooks.org/feeds/opds)
   * [Many Books
 ](http://manybooks.net/opds/index.php)
+  * [textos.info (Spanish)](https://www.textos.info/catalogo.atom)
+  * [Gallica (French)](https://gallica.bnf.fr/opds)
 
 
 TODO sample extracts and URLs https://github.com/clach04/webook_server/issues/4
