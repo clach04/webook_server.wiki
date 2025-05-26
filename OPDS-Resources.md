@@ -8,6 +8,7 @@
   * [standard ebooks OPDS server](https://standardebooks.org/feeds/opds)
   * [Many Books
 ](http://manybooks.net/opds/index.php)
+      * https://manybooks.net/opds/search?q=beowulf
   * [textos.info (Spanish)](https://www.textos.info/catalogo.atom)
   * [Gallica (French)](https://gallica.bnf.fr/opds)
 
