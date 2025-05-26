@@ -12,6 +12,12 @@
   * [textos.info (Spanish)](https://www.textos.info/catalogo.atom)
   * [Gallica (French)](https://gallica.bnf.fr/opds)
 
+## Sample URLs and documents
+
+```
+curl -v https://m.gutenberg.org/ebooks.opds/?format=opds -o gutenberg_opds_root.atom
+```
+------
 
 TODO sample extracts and URLs https://github.com/clach04/webook_server/issues/4
   * Example book, [The stone dragon and other tragic romances - Gilchrist, Murray -- Project Gutenberg](https://www.gutenberg.org/ebooks/76153).
