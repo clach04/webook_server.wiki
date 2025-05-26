@@ -17,11 +17,13 @@
 ```
 curl -v https://m.gutenberg.org/ebooks.opds/?format=opds -o gutenberg_opds_root.atom
 curl -v https://m.gutenberg.org/ebooks/search.opds/?sort_order=release_date -o gutenberg_opds_latest.atom
+curl -v https://www.gutenberg.org/ebooks/76153.opds -o gutenberg_opds_book_76153_stone_dragon.atom
 ```
 ------
 
 TODO sample extracts and URLs https://github.com/clach04/webook_server/issues/4
   * Example book, [The stone dragon and other tragic romances - Gilchrist, Murray -- Project Gutenberg](https://www.gutenberg.org/ebooks/76153).
+      * https://www.gutenberg.org/ebooks/76153.opds
   * https://standardebooks.org/ebooks/anonymous/gudrun/mary-pickering-nichols
       * eBook source https://github.com/standardebooks/anonymous_gudrun_mary-pickering-nichols
   * Beowulf
