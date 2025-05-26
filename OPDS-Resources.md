@@ -20,3 +20,5 @@ TODO sample extracts and URLs https://github.com/clach04/webook_server/issues/4
       * https://manybooks.net/titles/anonetext97bwulf11.html
       * https://manybooks.net/titles/tinkerc2594225942-8.html
       * Beówulf translation by James a harrison and Robert sharp
+          * many books TODO
+          * https://www.gutenberg.org/ebooks/9700
